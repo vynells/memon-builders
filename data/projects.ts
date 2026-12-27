@@ -85,6 +85,10 @@ const meta: Record<
     type: "Gray Structure",
     description: "Gray structure phase with daily site reporting.",
   },
+  "under-construction-project-4": {
+    title: "Under Construction — Project 4",
+    period: "Under Construction",
+  },
 };
 
 type ManifestEntry = (typeof manifest)[number];

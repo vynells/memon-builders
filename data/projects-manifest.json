@@ -234,5 +234,16 @@
       "/projects/under-construction/project-3/cover.jpg",
       "/projects/under-construction/project-3/photo-2.jpg"
     ]
+  },
+  {
+    "id": "under-construction-project-4",
+    "folderName": "PROJECT 4",
+    "slug": "project-4",
+    "category": "under-construction",
+    "status": "in-build",
+    "cover": "/projects/under-construction/project-4/cover.jpg",
+    "images": [
+      "/projects/under-construction/project-4/cover.jpg"
+    ]
   }
 ]
